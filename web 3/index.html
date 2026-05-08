@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Listing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- PRODUCTS -->
+    <div class="products" id="productList"></div>
+
+    <!-- CART -->
+    <div class="cart">
+        <h2>Cart <span class="badge" id="cartCount">0</span></h2>
+        <div id="cartItems"></div>
+        <p class="total">Total: ₱<span id="cartTotal">0</span></p>
+        <button onclick="clearCart()">Clear Cart</button>
+        <button onclick="checkout()">Checkout</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
